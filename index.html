@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Desarrollo Web - UPA ISC & ITI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="nav container">
+        <a href="index.html" class="logo">UPA</a>
+        <button class="nav-toggle" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="elementos.html">Elementos</a></li>
+            <li><a href="tablas.html">Tablas</a></li>
+            <li><a href="#contacto" class="btn btn-contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Soluciones digitales modernas</h1>
+        <p>Desarrollo web profesional con tecnologías actuales.</p>
+        <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+    </div>
+</section>
+
+<section id="servicios" class="section">
+    <div class="container">
+        <header class="section-header">
+            <h2>Nuestros Servicios</h2>
+            <p>Soluciones digitales integrales</p>
+        </header>
+        <div class="grid">
+            <article class="card">
+                <h3>Diseño UI</h3>
+                <p>Interfaces limpias y modernas.</p>
+            </article>
+            <article class="card">
+                <h3>Desarrollo Web</h3>
+                <p>Aplicaciones rápidas y seguras.</p>
+            </article>
+            <article class="card">
+                <h3>Optimización</h3>
+                <p>Rendimiento y accesibilidad.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="nosotros" class="section section-alt">
+    <div class="container two-columns">
+        <div>
+            <h2>Sobre Nosotros</h2>
+            <p>Equipo enfocado en soluciones web modernas y escalables.</p>
+        </div>
+        <div>
+            <img src="assets/images/about.jpg" alt="Equipo de desarrollo">
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="section">
+    <div class="container">
+        <header class="section-header">
+            <h2>Contacto</h2>
+            <p>Escríbenos para más información</p>
+        </header>
+        <form class="form">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea placeholder="Mensaje"></textarea>
+            <button class="btn btn-primary">Enviar</button>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <p>&copy; 2026 Universidad Politécnica de Atlacomúlco | Enrique Mateo Segundo</p>
+    </div>
+</footer>
+
+</body>
+</html>
